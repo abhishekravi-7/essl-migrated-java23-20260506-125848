@@ -1,0 +1,7 @@
+organization=qlikaccel
+projectKey=qlikaccel_Rathinam288_essl
+serverUrl=https://sonarcloud.io
+serverVersion=8.0.0.86668
+dashboardUrl=https://sonarcloud.io/dashboard?id=qlikaccel_Rathinam288_essl
+ceTaskId=AZ38ME9-DYwLL4iD58to
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZ38ME9-DYwLL4iD58to
